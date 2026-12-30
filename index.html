@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="container">
+
+    <header>
+        <h1>📅 Daily Planner</h1>
+        <button id="themeBtn" type="button" aria-label="Perjungti tamsiąją temą">🌙</button>
+    </header>
+
+    <form id="taskForm" class="task-input" novalidate>
+        <label for="taskInput" class="sr-only">Nauja užduotis</label>
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Įveskite naują užduotį..."
+            autocomplete="off"
+            required
+        >
+        <button id="addTaskBtn" type="submit">Pridėti</button>
+    </form>
+
+    <div class="filters" role="group" aria-label="Užduočių filtrai">
+        <button type="button" class="filter-btn active" data-filter="all">Visos</button>
+        <button type="button" class="filter-btn" data-filter="active">Aktyvios</button>
+        <button type="button" class="filter-btn" data-filter="completed">Atliktos</button>
+    </div>
+
+    <ul id="taskList" aria-live="polite"></ul>
+
+    <footer class="stats">
+        <p id="taskCount">Rodoma: 0 · Aktyvių: 0</p>
+        <button id="clearCompletedBtn" type="button" class="secondary-btn">
+            Išvalyti atliktas
+        </button>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
